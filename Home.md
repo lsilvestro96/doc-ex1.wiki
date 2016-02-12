@@ -5,4 +5,3 @@ Welcome to the doc-ex1 wiki!
     xcd morthy.jpg
 
 *This code makes a directory called Test, moves into that directory, and displays a hex dump of morthy.jpg
-*
